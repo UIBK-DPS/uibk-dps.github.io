@@ -22,6 +22,27 @@
         ]
     },
     {
+        "title": "Pulse: Multi-objective scheduling of service-based applications in multi-cluster cloud–edge–IoT infrastructures",
+        "year": 2026,
+        "citations": 3,
+        "link": "https://doi.org/10.1016/j.jnca.2026.104439",
+        "venue": "Journal of Network and Computer Applications",
+        "open_access": true,
+        "all_authors": [
+            "Marlon Etheredge",
+            "Juan Aznar-Poveda",
+            "Stefan Pedratscher",
+            "Abolfazl Younesi",
+            "Thomas Fahringer"
+        ],
+        "group_authors": [
+            "Thomas Fahringer",
+            "Stefan Pedratscher",
+            "Juan Aznar-Poveda",
+            "Marlon Etheredge"
+        ]
+    },
+    {
         "title": "CADD: Collaborative adaptive duty cycle and data reduction for congestion control in LoRaWAN",
         "year": 2026,
         "citations": 3,
@@ -59,27 +80,6 @@
         ],
         "group_authors": [
             "Philipp Gschwandtner"
-        ]
-    },
-    {
-        "title": "Pulse: Multi-objective scheduling of service-based applications in multi-cluster cloud–edge–IoT infrastructures",
-        "year": 2026,
-        "citations": 1,
-        "link": "https://doi.org/10.1016/j.jnca.2026.104439",
-        "venue": "Journal of Network and Computer Applications",
-        "open_access": true,
-        "all_authors": [
-            "Marlon Etheredge",
-            "Juan Aznar-Poveda",
-            "Stefan Pedratscher",
-            "Abolfazl Younesi",
-            "Thomas Fahringer"
-        ],
-        "group_authors": [
-            "Thomas Fahringer",
-            "Stefan Pedratscher",
-            "Juan Aznar-Poveda",
-            "Marlon Etheredge"
         ]
     },
     {
@@ -274,7 +274,7 @@
         "year": 2026,
         "citations": 0,
         "link": "https://doi.org/10.48550/arxiv.2608.00760",
-        "venue": "arXiv (Cornell University)",
+        "venue": "arXiv",
         "open_access": true,
         "all_authors": [
             "Andrés Ramírez",
@@ -351,14 +351,14 @@
     {
         "title": "A terminology for scientific workflow systems",
         "year": 2025,
-        "citations": 54,
+        "citations": 55,
         "link": "https://doi.org/10.1016/j.future.2025.107974",
         "venue": "Future Generation Computer Systems",
         "open_access": true,
         "all_authors": [
             "Frédéric Suter",
             "Tainã Coleman",
-            "İlkay Altintaş",
+            "İlkay Altıntaş",
             "Rosa M. Badia",
             "Bartosz Baliś",
             "Kyle Chard",
@@ -390,7 +390,7 @@
     {
         "title": "HealthCare 5.0: An industry 5.0 perspective for next-generation medical systems with synergistic integration of IoT, AI, and 6G",
         "year": 2025,
-        "citations": 35,
+        "citations": 36,
         "link": "https://doi.org/10.1016/j.iot.2025.101815",
         "venue": "Internet of Things",
         "open_access": true,
@@ -408,7 +408,7 @@
     {
         "title": "Splitwise: Collaborative Edge–Cloud Inference for LLMs via Lyapunov-Assisted DRL",
         "year": 2025,
-        "citations": 16,
+        "citations": 17,
         "link": "https://doi.org/10.1145/3773274.3774267",
         "venue": "IEEE/ACM International Conference on Utility and Cloud Computing (UCC)",
         "open_access": true,
@@ -578,7 +578,7 @@
         "year": 2025,
         "citations": 4,
         "link": "https://doi.org/10.48550/arxiv.2505.06022",
-        "venue": "arXiv (Cornell University)",
+        "venue": "arXiv",
         "open_access": true,
         "all_authors": [
             "Biagio Cosenza",
@@ -685,7 +685,7 @@
         "year": 2025,
         "citations": 2,
         "link": "https://doi.org/10.48550/arxiv.2503.10516",
-        "venue": "arXiv (Cornell University)",
+        "venue": "arXiv",
         "open_access": true,
         "all_authors": [
             "Fabian Knorr",
@@ -704,7 +704,7 @@
         "year": 2025,
         "citations": 2,
         "link": "https://doi.org/10.13124/9788860462022_46",
-        "venue": "Libera Università di Bolzano",
+        "venue": "Bozen-Bolzano University Press eBooks",
         "open_access": true,
         "all_authors": [
             "Sascha Hammes",
@@ -999,7 +999,7 @@
             "Jonathan Bader",
             "Riccardo Balin",
             "Daniel Balouek‐Thomert",
-            "Sarah Beecroft",
+            "Sarah J. Beecroft",
             "Khalid Belhajjame",
             "Rajat Bhattarai",
             "Wes Brewer",
@@ -1083,7 +1083,7 @@
     {
         "title": "SYCL-Bench 2020: Benchmarking SYCL 2020 on AMD, Intel, and NVIDIA GPUs",
         "year": 2024,
-        "citations": 20,
+        "citations": 21,
         "link": "https://doi.org/10.1145/3648115.3648120",
         "venue": "International Workshop on OpenCL",
         "open_access": true,
@@ -1209,6 +1209,24 @@
         ]
     },
     {
+        "title": "Evaluation of Storage Placement in Computing Continuum for a Robotic Application: A Simulation-Based Performance Analysis",
+        "year": 2024,
+        "citations": 3,
+        "link": "https://doi.org/10.1007/s10723-024-09758-2",
+        "venue": "Journal of Grid Computing",
+        "open_access": true,
+        "all_authors": [
+            "Zeinab Bakhshi",
+            "Zahra Najafabadi Samani",
+            "Guillermo Rodríguez-Navas",
+            "Hans Hansson",
+            "Radu Prodan"
+        ],
+        "group_authors": [
+            "Zahra Najafabadi-Samani"
+        ]
+    },
+    {
         "title": "Orchestration of Serverless Functions for Scalable Association Rule Mining with Apollo",
         "year": 2024,
         "citations": 2,
@@ -1305,7 +1323,7 @@
     {
         "title": "Workflows Community Summit 2022: A Roadmap Revolution",
         "year": 2023,
-        "citations": 41,
+        "citations": 40,
         "link": "https://doi.org/10.5281/zenodo.7750670",
         "venue": "Research Explorer (The University of Manchester)",
         "open_access": true,
@@ -1361,11 +1379,11 @@
             "Andy Gallo",
             "Arturo Sáez",
             "Daniel Garijo",
-            "Gerlach, Roman",
+            "Roman Gerlach",
             "Ryan Eric Grant",
             "Samuel Grayson",
             "Patricia A. Grubel",
-            "Gustafsson, Johan",
+            "Johan Gustafsson",
             "Valérie Hayot‐Sasson",
             "Óscar Hernández",
             "Marcus Hilbrich",
@@ -1374,7 +1392,7 @@
             "Fabian Lehmann",
             "André Luckow",
             "Jakob Luettgau",
-            "Maheshwari, Ketan",
+            "Ketan C. Maheshwari",
             "Motohiko Matsuda",
             "Doriana Medić",
             "Peter J. Mendygral",
@@ -1628,9 +1646,26 @@
         ]
     },
     {
+        "title": "Asynchronous Many-Task Systems and Applications: 4th International Workshop, WAMTA 2026, Garching, Germany, February 16–18, 2026, Proceedings",
+        "year": 2023,
+        "citations": 0,
+        "link": "https://doi.org/10.1007/978-3-032-27676-6",
+        "venue": "Lecture notes in computer science",
+        "open_access": false,
+        "all_authors": [
+            "Patrick Diehl",
+            "Peter Thoman",
+            "Hartmut Kaiser",
+            "Laxmikant V. Kalé"
+        ],
+        "group_authors": [
+            "Peter Thoman"
+        ]
+    },
+    {
         "title": "FaaScinating Resilience for Serverless Function Choreographies in Federated Clouds",
         "year": 2022,
-        "citations": 24,
+        "citations": 25,
         "link": "https://doi.org/10.1109/tnsm.2022.3162036",
         "venue": "IEEE Transactions on Network and Service Management",
         "open_access": true,
@@ -1680,7 +1715,7 @@
     {
         "title": "On the Compilation Performance of Current SYCL Implementations",
         "year": 2022,
-        "citations": 10,
+        "citations": 11,
         "link": "https://doi.org/10.1145/3529538.3529548",
         "venue": "International Workshop on OpenCL",
         "open_access": true,
@@ -1758,7 +1793,7 @@
         "all_authors": [
             "Evangelia Athanasaki",
             "Norbert Meyer",
-            "M. Cestari",
+            "Mirko Cestari",
             "A.Tuncer Durak",
             "Philipp Gschwandtner"
         ],
@@ -1783,7 +1818,7 @@
     {
         "title": "A Community Roadmap for Scientific Workflows Research and Development",
         "year": 2021,
-        "citations": 82,
+        "citations": 81,
         "link": "https://doi.org/10.1109/works54523.2021.00016",
         "venue": "UvA-DARE (University of Amsterdam)",
         "open_access": true,
@@ -1842,7 +1877,7 @@
     {
         "title": "ndzip: A High-Throughput Parallel Lossless Compressor for Scientific Data",
         "year": 2021,
-        "citations": 40,
+        "citations": 39,
         "link": "https://doi.org/10.1109/dcc50243.2021.00018",
         "venue": "DCC",
         "open_access": false,
@@ -1857,11 +1892,28 @@
         ]
     },
     {
+        "title": "xAFCL: Run Scalable Function Choreographies Across Multiple FaaS Systems",
+        "year": 2021,
+        "citations": 33,
+        "link": "https://doi.org/10.1109/tsc.2021.3128137",
+        "venue": "IEEE Transactions on Services Computing",
+        "open_access": false,
+        "all_authors": [
+            "Sasko Ristov",
+            "Stefan Pedratscher",
+            "Thomas Fahringer"
+        ],
+        "group_authors": [
+            "Thomas Fahringer",
+            "Stefan Pedratscher"
+        ]
+    },
+    {
         "title": "Workflows Community Summit: Bringing the Scientific Workflows Community Together",
         "year": 2021,
-        "citations": 34,
+        "citations": 28,
         "link": "https://doi.org/10.48550/arxiv.2103.09181",
-        "venue": "arXiv (Cornell University)",
+        "venue": "arXiv",
         "open_access": true,
         "all_authors": [
             "Rafael Ferreira da Silva",
@@ -1915,28 +1967,11 @@
         ]
     },
     {
-        "title": "xAFCL: Run Scalable Function Choreographies Across Multiple FaaS Systems",
-        "year": 2021,
-        "citations": 33,
-        "link": "https://doi.org/10.1109/tsc.2021.3128137",
-        "venue": "IEEE Transactions on Services Computing",
-        "open_access": false,
-        "all_authors": [
-            "Sasko Ristov",
-            "Stefan Pedratscher",
-            "Thomas Fahringer"
-        ],
-        "group_authors": [
-            "Thomas Fahringer",
-            "Stefan Pedratscher"
-        ]
-    },
-    {
         "title": "Workflows Community Summit: Advancing the State-of-the-art of Scientific Workflows Management Systems Research and Development",
         "year": 2021,
         "citations": 19,
         "link": "https://doi.org/10.5281/zenodo.4915800",
-        "venue": "arXiv (Cornell University)",
+        "venue": "arXiv",
         "open_access": true,
         "all_authors": [
             "Rafael Ferreira da Silva",
@@ -2060,7 +2095,7 @@
     {
         "title": "The cluster coffer: Teaching HPC on the road",
         "year": 2021,
-        "citations": 6,
+        "citations": 7,
         "link": "https://doi.org/10.1016/j.jpdc.2021.04.013",
         "venue": "Journal of Parallel and Distributed Computing",
         "open_access": true,
@@ -2137,7 +2172,7 @@
     {
         "title": "Evolutionary Multi-Objective Workflow Scheduling for Volatile Resources in the Cloud",
         "year": 2020,
-        "citations": 56,
+        "citations": 55,
         "link": "https://doi.org/10.1109/tcc.2020.2993250",
         "venue": "IEEE Transactions on Cloud Computing",
         "open_access": true,
@@ -2152,7 +2187,7 @@
     {
         "title": "SYCL-Bench: A Versatile Cross-Platform Benchmark Suite for Heterogeneous Computing",
         "year": 2020,
-        "citations": 33,
+        "citations": 31,
         "link": "https://doi.org/10.1007/978-3-030-57675-2_39",
         "venue": "Lecture notes in computer science",
         "open_access": true,
@@ -2191,6 +2226,24 @@
         ]
     },
     {
+        "title": "RTX-RSim: Accelerated Vulkan Room Response Simulation for Time-of-Flight Imaging",
+        "year": 2020,
+        "citations": 16,
+        "link": "https://doi.org/10.1145/3388333.3388662",
+        "venue": "International Workshop on OpenCL",
+        "open_access": false,
+        "all_authors": [
+            "Peter Thoman",
+            "Markus Wippler",
+            "Robert Hranitzky",
+            "Thomas Fahringer"
+        ],
+        "group_authors": [
+            "Thomas Fahringer",
+            "Peter Thoman"
+        ]
+    },
+    {
         "title": "Simplified Workflow Simulation on Clouds based on Computation and Communication Noisiness",
         "year": 2020,
         "citations": 15,
@@ -2205,24 +2258,6 @@
         ],
         "group_authors": [
             "Thomas Fahringer"
-        ]
-    },
-    {
-        "title": "RTX-RSim: Accelerated Vulkan Room Response Simulation for Time-of-Flight Imaging",
-        "year": 2020,
-        "citations": 15,
-        "link": "https://doi.org/10.1145/3388333.3388662",
-        "venue": "International Workshop on OpenCL",
-        "open_access": false,
-        "all_authors": [
-            "Peter Thoman",
-            "Markus Wippler",
-            "Robert Hranitzky",
-            "Thomas Fahringer"
-        ],
-        "group_authors": [
-            "Thomas Fahringer",
-            "Peter Thoman"
         ]
     },
     {
@@ -2248,25 +2283,6 @@
         ]
     },
     {
-        "title": "Resilient Techniques Against Disruptions of Volatile Cloud Resources",
-        "year": 2020,
-        "citations": 6,
-        "link": "https://doi.org/10.1007/978-3-030-44685-7_15",
-        "venue": "Computer communications and networks",
-        "open_access": false,
-        "all_authors": [
-            "Sasko Ristov",
-            "Thomas Fahringer",
-            "David Peer",
-            "Thanh-Phuong Pham",
-            "Marjan Gušev",
-            "Carmen Mas Machuca"
-        ],
-        "group_authors": [
-            "Thomas Fahringer"
-        ]
-    },
-    {
         "title": "Emergency Networks for Post-Disaster Scenarios",
         "year": 2020,
         "citations": 6,
@@ -2288,20 +2304,22 @@
         ]
     },
     {
-        "title": "Datasets for Benchmarking Floating-Point Compressors",
+        "title": "Resilient Techniques Against Disruptions of Volatile Cloud Resources",
         "year": 2020,
         "citations": 6,
-        "link": "https://doi.org/10.48550/arxiv.2011.02849",
-        "venue": "arXiv (Cornell University)",
-        "open_access": true,
+        "link": "https://doi.org/10.1007/978-3-030-44685-7_15",
+        "venue": "Computer communications and networks",
+        "open_access": false,
         "all_authors": [
-            "Fabian Knorr",
-            "Peter Thoman",
-            "Thomas Fahringer"
+            "Sasko Ristov",
+            "Thomas Fahringer",
+            "David Peer",
+            "Thanh-Phuong Pham",
+            "Marjan Gušev",
+            "Carmen Mas Machuca"
         ],
         "group_authors": [
-            "Thomas Fahringer",
-            "Peter Thoman"
+            "Thomas Fahringer"
         ]
     },
     {
@@ -2321,11 +2339,28 @@
         ]
     },
     {
+        "title": "Datasets for Benchmarking Floating-Point Compressors",
+        "year": 2020,
+        "citations": 5,
+        "link": "https://doi.org/10.48550/arxiv.2011.02849",
+        "venue": "arXiv",
+        "open_access": true,
+        "all_authors": [
+            "Fabian Knorr",
+            "Peter Thoman",
+            "Thomas Fahringer"
+        ],
+        "group_authors": [
+            "Thomas Fahringer",
+            "Peter Thoman"
+        ]
+    },
+    {
         "title": "Running on Raygun",
         "year": 2020,
         "citations": 3,
         "link": "https://doi.org/10.48550/arxiv.2001.09792",
-        "venue": "arXiv (Cornell University)",
+        "venue": "arXiv",
         "open_access": true,
         "all_authors": [
             "Hirsch, Alexander",
