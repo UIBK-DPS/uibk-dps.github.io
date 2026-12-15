@@ -67,25 +67,9 @@
         ]
     },
     {
-        "title": "High-resolution simulations of non-thermal emission from LS 5039",
-        "year": 2026,
-        "citations": 2,
-        "link": "https://doi.org/10.1051/0004-6361/202556701",
-        "venue": "Astronomy and Astrophysics",
-        "open_access": true,
-        "all_authors": [
-            "R. Kissmann",
-            "David Miles Huber",
-            "Philipp Gschwandtner"
-        ],
-        "group_authors": [
-            "Philipp Gschwandtner"
-        ]
-    },
-    {
         "title": "Enabling Agentic AI across the Cloud-Edge Computing Continuum: A Research Roadmap",
         "year": 2026,
-        "citations": 1,
+        "citations": 2,
         "link": "https://doi.org/10.15439/2026f0210",
         "venue": "Annals of Computer Science and Information Systems",
         "open_access": true,
@@ -108,6 +92,56 @@
         "group_authors": [
             "Thomas Fahringer",
             "Zahra Najafabadi-Samani"
+        ]
+    },
+    {
+        "title": "Concurrent Scheduling of High-Level Parallel Programs on Multi-GPU Systems",
+        "year": 2026,
+        "citations": 2,
+        "link": "https://doi.org/10.21203/rs.3.rs-10805354/v1",
+        "venue": "Research Square",
+        "open_access": true,
+        "all_authors": [
+            "Peter Thoman",
+            "Fabian Knorr",
+            "Philip Salzmann"
+        ],
+        "group_authors": [
+            "Peter Thoman"
+        ]
+    },
+    {
+        "title": "High-resolution simulations of non-thermal emission from LS 5039",
+        "year": 2026,
+        "citations": 2,
+        "link": "https://doi.org/10.1051/0004-6361/202556701",
+        "venue": "Astronomy and Astrophysics",
+        "open_access": true,
+        "all_authors": [
+            "R. Kissmann",
+            "David Miles Huber",
+            "Philipp Gschwandtner"
+        ],
+        "group_authors": [
+            "Philipp Gschwandtner"
+        ]
+    },
+    {
+        "title": "A High-Level API for End-to-End Data Compression in Multi-GPU Cluster Applications",
+        "year": 2026,
+        "citations": 1,
+        "link": "https://doi.org/10.1007/s10766-026-00818-6",
+        "venue": "International Journal of Parallel Programming",
+        "open_access": true,
+        "all_authors": [
+            "Gabriel Mitterrutzner",
+            "Peter Thoman",
+            "Philipp Gschwandtner"
+        ],
+        "group_authors": [
+            "Peter Thoman",
+            "Philipp Gschwandtner",
+            "Gabriel Mitterrutzner"
         ]
     },
     {
@@ -236,24 +270,6 @@
         ]
     },
     {
-        "title": "A High-Level API for End-to-End Data Compression in Multi-GPU Cluster Applications",
-        "year": 2026,
-        "citations": 0,
-        "link": "https://doi.org/10.1007/s10766-026-00818-6",
-        "venue": "International Journal of Parallel Programming",
-        "open_access": true,
-        "all_authors": [
-            "Gabriel Mitterrutzner",
-            "Peter Thoman",
-            "Philipp Gschwandtner"
-        ],
-        "group_authors": [
-            "Peter Thoman",
-            "Philipp Gschwandtner",
-            "Gabriel Mitterrutzner"
-        ]
-    },
-    {
         "title": "Evaluating the Parallelization Capabilities of State-of-the-Art Agentic Large Language Models",
         "year": 2026,
         "citations": 0,
@@ -351,7 +367,7 @@
     {
         "title": "A terminology for scientific workflow systems",
         "year": 2025,
-        "citations": 56,
+        "citations": 57,
         "link": "https://doi.org/10.1016/j.future.2025.107974",
         "venue": "Future Generation Computer Systems",
         "open_access": true,
@@ -371,7 +387,7 @@
             "Daniel S. Katz",
             "Johannes Köster",
             "Ulf Leser",
-            "Kshitij R. Mehta",
+            "Kshitij Mehta",
             "Hilary Oliver",
             "J. L. Peterson",
             "Giovanni Pizzi",
@@ -390,7 +406,7 @@
     {
         "title": "HealthCare 5.0: An industry 5.0 perspective for next-generation medical systems with synergistic integration of IoT, AI, and 6G",
         "year": 2025,
-        "citations": 37,
+        "citations": 38,
         "link": "https://doi.org/10.1016/j.iot.2025.101815",
         "venue": "Internet of Things",
         "open_access": true,
@@ -408,7 +424,7 @@
     {
         "title": "Splitwise: Collaborative Edge–Cloud Inference for LLMs via Lyapunov-Assisted DRL",
         "year": 2025,
-        "citations": 17,
+        "citations": 19,
         "link": "https://doi.org/10.1145/3773274.3774267",
         "venue": "IEEE/ACM International Conference on Utility and Cloud Computing (UCC)",
         "open_access": true,
@@ -428,7 +444,7 @@
     {
         "title": "ADRL: A reconfigurable energy-efficient transmission policy for mobile LoRa devices based on reinforcement learning",
         "year": 2025,
-        "citations": 15,
+        "citations": 16,
         "link": "https://doi.org/10.1016/j.iot.2025.101577",
         "venue": "Internet of Things",
         "open_access": true,
@@ -474,7 +490,7 @@
     {
         "title": "MOSAIC: Mobility-Oriented Scheduling and Intelligent Resource Allocation for IoT",
         "year": 2025,
-        "citations": 8,
+        "citations": 9,
         "link": "https://doi.org/10.1109/tmc.2025.3640765",
         "venue": "IEEE Transactions on Mobile Computing",
         "open_access": true,
@@ -487,6 +503,30 @@
         ],
         "group_authors": [
             "Thomas Fahringer"
+        ]
+    },
+    {
+        "title": "SmartKV: A cost-effective and low-latency geo-distributed key-value store for the computing continuum",
+        "year": 2025,
+        "citations": 6,
+        "link": "https://doi.org/10.1016/j.future.2025.107857",
+        "venue": "Future Generation Computer Systems",
+        "open_access": true,
+        "all_authors": [
+            "Juan Aznar-Poveda",
+            "Maximilian Franz Ebner",
+            "Thomas Fahringer",
+            "Zahra Najafabadi Samani",
+            "Marlon Etheredge",
+            "Stefan Pedratscher",
+            "Nishant Saurabh"
+        ],
+        "group_authors": [
+            "Thomas Fahringer",
+            "Stefan Pedratscher",
+            "Juan Aznar-Poveda",
+            "Marlon Etheredge",
+            "Zahra Najafabadi-Samani"
         ]
     },
     {
@@ -547,30 +587,6 @@
             "Thomas Fahringer",
             "Peter Thoman",
             "Philipp Gschwandtner"
-        ]
-    },
-    {
-        "title": "SmartKV: A cost-effective and low-latency geo-distributed key-value store for the computing continuum",
-        "year": 2025,
-        "citations": 5,
-        "link": "https://doi.org/10.1016/j.future.2025.107857",
-        "venue": "Future Generation Computer Systems",
-        "open_access": true,
-        "all_authors": [
-            "Juan Aznar-Poveda",
-            "Maximilian Franz Ebner",
-            "Thomas Fahringer",
-            "Zahra Najafabadi Samani",
-            "Marlon Etheredge",
-            "Stefan Pedratscher",
-            "Nishant Saurabh"
-        ],
-        "group_authors": [
-            "Thomas Fahringer",
-            "Stefan Pedratscher",
-            "Juan Aznar-Poveda",
-            "Marlon Etheredge",
-            "Zahra Najafabadi-Samani"
         ]
     },
     {
@@ -696,25 +712,6 @@
             "Stefan Pedratscher",
             "Juan Aznar-Poveda",
             "Marlon Etheredge"
-        ]
-    },
-    {
-        "title": "Concurrent Scheduling of High-Level Parallel Programs on Multi-GPU Systems",
-        "year": 2025,
-        "citations": 2,
-        "link": "https://doi.org/10.48550/arxiv.2503.10516",
-        "venue": "arXiv",
-        "open_access": true,
-        "all_authors": [
-            "Fabian Knorr",
-            "Philip Salzmann",
-            "Peter Thoman",
-            "Thomas Fahringer"
-        ],
-        "group_authors": [
-            "Thomas Fahringer",
-            "Peter Thoman",
-            "Philip Salzmann"
         ]
     },
     {
@@ -1083,7 +1080,7 @@
     {
         "title": "SYCL-Bench 2020: Benchmarking SYCL 2020 on AMD, Intel, and NVIDIA GPUs",
         "year": 2024,
-        "citations": 21,
+        "citations": 23,
         "link": "https://doi.org/10.1145/3648115.3648120",
         "venue": "International Workshop on OpenCL",
         "open_access": true,
@@ -1100,28 +1097,9 @@
         ]
     },
     {
-        "title": "Proactive Adaptation of Data Rate in Mobile LoRa-Based IoT Devices Using Machine Learning",
-        "year": 2024,
-        "citations": 9,
-        "link": "https://doi.org/10.1109/vtc2024-spring62846.2024.10683082",
-        "venue": "IEEE Vehicular Technology Conference",
-        "open_access": false,
-        "all_authors": [
-            "Laura Acosta-Garcia",
-            "Juan Aznar-Poveda",
-            "Antonio-Javier García-Sánchez",
-            "Joan García-Haro",
-            "Thomas Fahringer"
-        ],
-        "group_authors": [
-            "Thomas Fahringer",
-            "Juan Aznar-Poveda"
-        ]
-    },
-    {
         "title": "Performance of a Distributed Apriori Algorithm Using the Serverless Functions of the Apollo Framework",
         "year": 2024,
-        "citations": 9,
+        "citations": 11,
         "link": "https://doi.org/10.1007/978-3-031-70595-3_37",
         "venue": "Lecture notes in networks and systems",
         "open_access": true,
@@ -1133,6 +1111,25 @@
             "Juan Aznar-Poveda",
             "Thomas Fahringer",
             "Dirk Draheim"
+        ],
+        "group_authors": [
+            "Thomas Fahringer",
+            "Juan Aznar-Poveda"
+        ]
+    },
+    {
+        "title": "Proactive Adaptation of Data Rate in Mobile LoRa-Based IoT Devices Using Machine Learning",
+        "year": 2024,
+        "citations": 10,
+        "link": "https://doi.org/10.1109/vtc2024-spring62846.2024.10683082",
+        "venue": "IEEE Vehicular Technology Conference",
+        "open_access": false,
+        "all_authors": [
+            "Laura Acosta-Garcia",
+            "Juan Aznar-Poveda",
+            "Antonio-Javier García-Sánchez",
+            "Joan García-Haro",
+            "Thomas Fahringer"
         ],
         "group_authors": [
             "Thomas Fahringer",
@@ -1305,9 +1302,9 @@
     {
         "title": "Workflows Community Summit 2022: A Roadmap Revolution",
         "year": 2023,
-        "citations": 40,
-        "link": "https://doi.org/10.5281/zenodo.7750670",
-        "venue": "Research Explorer (The University of Manchester)",
+        "citations": 51,
+        "link": "https://doi.org/10.2172/2006942",
+        "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
         "open_access": true,
         "all_authors": [
             "Rafael Ferreira da Silva",
@@ -1315,7 +1312,7 @@
             "Venkat Bala",
             "Deborah Bard",
             "Peer‐Timo Bremer",
-            "Buckley, Ian",
+            "Ian Buckley",
             "Silvina Caíno‐Lores",
             "Kyle Chard",
             "Carole Goble",
@@ -1324,15 +1321,15 @@
             "Daniel Laney",
             "Manish Parashar",
             "Frédéric Suter",
-            "Tyler, Nick",
+            "Nick Tyler",
             "Thomas D. Uram",
             "İlkay Altıntaş",
             "Stefan Andersson",
             "William D. Arndt",
-            "Aznar, Juan",
+            "Juan Aznar",
             "Jonathan Bader",
             "Bartosz Baliś",
-            "Chris Blanton",
+            "Christopher J. Blanton",
             "Kelly Rosa Braghetto",
             "Aharon Brodutch",
             "Paul Brunk",
@@ -1346,7 +1343,7 @@
             "Michael Robin Crusoe",
             "W. S. Cunningham",
             "Bruno P. Kinoshita",
-            "Paolo Di Tommaso",
+            "Paolo Di Tomasso",
             "Charles M. Doutriaux",
             "Matthew T. Downton",
             "Wael R Elwasif",
@@ -1359,7 +1356,7 @@
             "Anne Fouilloux",
             "Luiz M. R. Gadelha Jr.",
             "Andy Gallo",
-            "Arturo Sáez",
+            "Artur Garcia",
             "Daniel Garijo",
             "Roman Gerlach",
             "Ryan Eric Grant",
@@ -1383,7 +1380,7 @@
             "Maciej Pawlik",
             "Loïc Pottier",
             "Line Catherine Pouchard",
-            "Putz, Mathias",
+            "Mathias Putz",
             "Santosh Kumar Radha",
             "Lavanya Ramakrishnan",
             "Sasko Ristov",
@@ -1398,7 +1395,7 @@
             "Raül Sirvent",
             "Tyler J. Skluzacek",
             "Stian Soiland‐Reyes",
-            "Renan Pedra de Souza",
+            "Renan Souza",
             "Sreenivas Rangan Sukumar",
             "Ziheng Sun",
             "Alan Sussman",
@@ -1418,7 +1415,7 @@
     {
         "title": "Dynamic transmission policy for enhancing LoRa network performance: A deep reinforcement learning approach",
         "year": 2023,
-        "citations": 28,
+        "citations": 29,
         "link": "https://doi.org/10.1016/j.iot.2023.100974",
         "venue": "Internet of Things",
         "open_access": true,
@@ -1437,7 +1434,7 @@
     {
         "title": "An Asynchronous Dataflow-Driven Execution Model For Distributed Accelerator Computing",
         "year": 2023,
-        "citations": 24,
+        "citations": 23,
         "link": "https://doi.org/10.1109/ccgrid57682.2023.00018",
         "venue": "IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid)",
         "open_access": true,
@@ -1473,6 +1470,22 @@
         ],
         "group_authors": [
             "Zahra Najafabadi-Samani"
+        ]
+    },
+    {
+        "title": "High-resolution simulations of LS 5039",
+        "year": 2023,
+        "citations": 8,
+        "link": "https://doi.org/10.1051/0004-6361/202345934",
+        "venue": "Astronomy and Astrophysics",
+        "open_access": true,
+        "all_authors": [
+            "R. Kissmann",
+            "David Huber",
+            "Philipp Gschwandtner"
+        ],
+        "group_authors": [
+            "Philipp Gschwandtner"
         ]
     },
     {
@@ -1526,19 +1539,20 @@
         ]
     },
     {
-        "title": "High-resolution simulations of LS 5039",
+        "title": "Proactive SLA-aware Application Placement in the Computing Continuum",
         "year": 2023,
         "citations": 7,
-        "link": "https://doi.org/10.1051/0004-6361/202345934",
-        "venue": "Astronomy and Astrophysics",
-        "open_access": true,
+        "link": "https://doi.org/10.1109/ipdps54959.2023.00054",
+        "venue": "IEEE International Parallel and Distributed Processing Symposium (IPDPS)",
+        "open_access": false,
         "all_authors": [
-            "R. Kissmann",
-            "David Huber",
-            "Philipp Gschwandtner"
+            "Zahra Najafabadi Samani",
+            "Narges Mehran",
+            "Dragi Kimovski",
+            "Radu Prodan"
         ],
         "group_authors": [
-            "Philipp Gschwandtner"
+            "Zahra Najafabadi-Samani"
         ]
     },
     {
@@ -1559,23 +1573,6 @@
             "Thomas Fahringer",
             "Stefan Pedratscher",
             "Juan Aznar-Poveda",
-            "Zahra Najafabadi-Samani"
-        ]
-    },
-    {
-        "title": "Proactive SLA-aware Application Placement in the Computing Continuum",
-        "year": 2023,
-        "citations": 5,
-        "link": "https://doi.org/10.1109/ipdps54959.2023.00054",
-        "venue": "IEEE International Parallel and Distributed Processing Symposium (IPDPS)",
-        "open_access": false,
-        "all_authors": [
-            "Zahra Najafabadi Samani",
-            "Narges Mehran",
-            "Dragi Kimovski",
-            "Radu Prodan"
-        ],
-        "group_authors": [
             "Zahra Najafabadi-Samani"
         ]
     },
@@ -1647,7 +1644,7 @@
     {
         "title": "FaaScinating Resilience for Serverless Function Choreographies in Federated Clouds",
         "year": 2022,
-        "citations": 25,
+        "citations": 24,
         "link": "https://doi.org/10.1109/tnsm.2022.3162036",
         "venue": "IEEE Transactions on Network and Service Management",
         "open_access": true,
@@ -1750,7 +1747,7 @@
     {
         "title": "Celerity: How (Well) Does the SYCL API Translate to Distributed Clusters?",
         "year": 2022,
-        "citations": 3,
+        "citations": 4,
         "link": "https://doi.org/10.1145/3529538.3530004",
         "venue": "International Workshop on OpenCL",
         "open_access": true,
@@ -1800,7 +1797,7 @@
     {
         "title": "A Community Roadmap for Scientific Workflows Research and Development",
         "year": 2021,
-        "citations": 81,
+        "citations": 80,
         "link": "https://doi.org/10.1109/works54523.2021.00016",
         "venue": "UvA-DARE (University of Amsterdam)",
         "open_access": true,
@@ -1826,7 +1823,7 @@
             "Daniel Laney",
             "Ulf Leser",
             "Maciej Malawski",
-            "Kshitij R. Mehta",
+            "Kshitij Mehta",
             "Loïc Pottier",
             "Jonathan Ozik",
             "J. L. Peterson",
@@ -1876,7 +1873,7 @@
     {
         "title": "xAFCL: Run Scalable Function Choreographies Across Multiple FaaS Systems",
         "year": 2021,
-        "citations": 34,
+        "citations": 36,
         "link": "https://doi.org/10.1109/tsc.2021.3128137",
         "venue": "IEEE Transactions on Services Computing",
         "open_access": false,
@@ -1929,7 +1926,7 @@
             "Bertram Ludäscher",
             "Ketan C. Maheshwari",
             "Marta Mattoso",
-            "Kshitij R. Mehta",
+            "Kshitij Mehta",
             "Todd Munson",
             "Jonathan Ozik",
             "Tom Peterka",
@@ -1951,7 +1948,7 @@
     {
         "title": "Workflows Community Summit: Advancing the State-of-the-art of Scientific Workflows Management Systems Research and Development",
         "year": 2021,
-        "citations": 19,
+        "citations": 18,
         "link": "https://doi.org/10.5281/zenodo.4915800",
         "venue": "arXiv",
         "open_access": true,
@@ -1996,7 +1993,7 @@
             "Ketan C. Maheshwari",
             "Maciej Malawski",
             "Rajiv Mayani",
-            "Kshitij R. Mehta",
+            "Kshitij Mehta",
             "André Merzky",
             "Todd Munson",
             "Jonathan Ozik",
@@ -2020,6 +2017,24 @@
         ]
     },
     {
+        "title": "Apollo: towards an efficient distributed orchestration of serverless function compositions in the cloud-edge continuum",
+        "year": 2021,
+        "citations": 17,
+        "link": "https://doi.org/10.1145/3468737.3494103",
+        "venue": "IEEE/ACM International Conference on Utility and Cloud Computing (UCC)",
+        "open_access": false,
+        "all_authors": [
+            "Fedor Smirnov",
+            "Chris Engelhardt",
+            "Jakob Mittelberger",
+            "Behnaz Pourmohseni",
+            "Thomas Fahringer"
+        ],
+        "group_authors": [
+            "Thomas Fahringer"
+        ]
+    },
+    {
         "title": "Sylkan: Towards a Vulkan Compute Target Platform for SYCL",
         "year": 2021,
         "citations": 16,
@@ -2037,27 +2052,9 @@
         ]
     },
     {
-        "title": "Apollo: towards an efficient distributed orchestration of serverless function compositions in the cloud-edge continuum",
-        "year": 2021,
-        "citations": 16,
-        "link": "https://doi.org/10.1145/3468737.3494103",
-        "venue": "IEEE/ACM International Conference on Utility and Cloud Computing (UCC)",
-        "open_access": false,
-        "all_authors": [
-            "Fedor Smirnov",
-            "Chris Engelhardt",
-            "Jakob Mittelberger",
-            "Behnaz Pourmohseni",
-            "Thomas Fahringer"
-        ],
-        "group_authors": [
-            "Thomas Fahringer"
-        ]
-    },
-    {
         "title": "Multi‐GPU room response simulation with hardware raytracing",
         "year": 2021,
-        "citations": 10,
+        "citations": 11,
         "link": "https://doi.org/10.1002/cpe.6663",
         "venue": "Concurrency and Computation Practice and Experience",
         "open_access": true,
@@ -2137,7 +2134,7 @@
     {
         "title": "AFCL: An Abstract Function Choreography Language for serverless workflow specification",
         "year": 2020,
-        "citations": 63,
+        "citations": 62,
         "link": "https://doi.org/10.1016/j.future.2020.08.012",
         "venue": "Future Generation Computer Systems",
         "open_access": true,
@@ -2265,6 +2262,27 @@
         ]
     },
     {
+        "title": "Emergency Networks for Post-Disaster Scenarios",
+        "year": 2020,
+        "citations": 7,
+        "link": "https://doi.org/10.1007/978-3-030-44685-7_11",
+        "venue": "Computer communications and networks",
+        "open_access": true,
+        "all_authors": [
+            "Gianluca Rizzo",
+            "Sasko Ristov",
+            "Thomas Fahringer",
+            "Marjan Gušev",
+            "Matija Džanko",
+            "Ivana Bilić",
+            "Christian Esposito",
+            "Torsten Ingo Braun"
+        ],
+        "group_authors": [
+            "Thomas Fahringer"
+        ]
+    },
+    {
         "title": "Resilient Techniques Against Disruptions of Volatile Cloud Resources",
         "year": 2020,
         "citations": 6,
@@ -2278,27 +2296,6 @@
             "Thanh-Phuong Pham",
             "Marjan Gušev",
             "Carmen Mas Machuca"
-        ],
-        "group_authors": [
-            "Thomas Fahringer"
-        ]
-    },
-    {
-        "title": "Emergency Networks for Post-Disaster Scenarios",
-        "year": 2020,
-        "citations": 6,
-        "link": "https://doi.org/10.1007/978-3-030-44685-7_11",
-        "venue": "Computer communications and networks",
-        "open_access": true,
-        "all_authors": [
-            "Gianluca Rizzo",
-            "Sasko Ristov",
-            "Thomas Fahringer",
-            "Marjan Gušev",
-            "Matija Džanko",
-            "Ivana Bilić",
-            "Christian Esposito",
-            "Torsten Ingo Braun"
         ],
         "group_authors": [
             "Thomas Fahringer"
